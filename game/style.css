@@ -1,0 +1,27 @@
+html, body {
+  margin: 0;
+  height: 100%;
+  overflow: hidden;
+  background: #1b1230;
+}
+body {
+  display: grid;
+  place-items: center;
+  background:
+    radial-gradient(120% 90% at 68% 30%, #4a2350 0%, #241338 55%, #120a24 100%);
+}
+#game {
+  display: block;
+  width: min(100vw, calc(100vh * 1.6));
+  height: min(100vh, calc(100vw / 1.6));
+  touch-action: none;
+  box-shadow: 0 24px 80px rgba(0, 0, 0, 0.55);
+}
+#status {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
